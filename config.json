@@ -1,3 +1,4 @@
 {
-  "ground_truth_path": "data/ground_truth.json"
+  "ground_truth_path": "data/ground_truth.json",
+  "ntrip_path": "data/ntrip.json"
 }
